@@ -18,24 +18,6 @@ struct ContentView: View {
         VStack(spacing: 20) {
             Text("Escolha o ambiente")
                 .font(.title)
-
-//            Button("Entrar na Caverna") {
-//                Task {
-//                    await openImmersiveSpace(id: caveID)
-//                }
-//            }
-//
-//            Button("Entrar na Montanha") {
-//                Task {
-//                    await openImmersiveSpace(id: mountainID)
-//                }
-//            }
-//
-//            Button("Sair do Imersivo") {
-//                Task {
-//                    await dismissImmersiveSpace()
-//                }
-//            }
             
             ToogleMountain(store: MountainStore(), interactor: MountainInteractor(presenter: MountainPresenter(store: MountainStore())))
             
