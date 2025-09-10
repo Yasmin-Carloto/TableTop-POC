@@ -1,0 +1,17 @@
+{
+  "pathsToIds" : {
+    "ImmersiveContent\/Sources\/ImmersiveContent\/ImmersiveContent.rkassets\/Assets\/cubo_totens.usdc" : "5A458554-72A5-4C32-A1AC-4546089FB654",
+    "ImmersiveContent\/Sources\/ImmersiveContent\/ImmersiveContent.rkassets\/Assets\/noborders_cave.usdc" : "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+    "ImmersiveContent\/Sources\/ImmersiveContent\/ImmersiveContent.rkassets\/Scenes\/Cave.usda" : "E4868317-403C-4EDD-8043-58AED0E57264",
+    "ImmersiveContent\/Sources\/ImmersiveContent\/ImmersiveContent.rkassets\/Scenes\/MountainTop.usda" : "3A0E5F8D-0134-4782-9B54-976C5C37D908",
+    "NoBorders\/Sources\/NoBorders\/NoBorders.rkassets\/Scene.usda" : "A79C3D33-1D60-4490-B71D-D14AE06E4CA1",
+    "NoBorders\/Sources\/NoBorders\/NoBorders.rkassets\/Scenes\/Cave.usda" : "D03D7B77-7335-4DB4-AA0C-3D19E6B0FE6A",
+    "NoBorders\/Sources\/NoBorders\/NoBorders.rkassets\/Scenes\/Untitled%20Scene.usda" : "E9BD1D94-515B-468B-8A94-BCBAC759FAA8"
+  },
+  "projectID" : 9077787201410898640,
+  "uuidToIntID" : {
+    "5A458554-72A5-4C32-A1AC-4546089FB654" : -9071018232009793824,
+    "937FF3C2-EDEC-46CB-BD79-8246258C4E70" : 5940385518402575926,
+    "E4868317-403C-4EDD-8043-58AED0E57264" : -371479389306752704
+  }
+}

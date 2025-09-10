@@ -1,0 +1,263 @@
+{
+  "3A0E5F8D-0134-4782-9B54-976C5C37D908" : {
+    "objectMetadataList" : [
+      [
+        "3A0E5F8D-0134-4782-9B54-976C5C37D908",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "5A458554-72A5-4C32-A1AC-4546089FB654" : {
+    "objectMetadataList" : [
+      [
+        "5A458554-72A5-4C32-A1AC-4546089FB654",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "937FF3C2-EDEC-46CB-BD79-8246258C4E70" : {
+    "objectMetadataList" : [
+      [
+        "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+        "root",
+        "grade"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+        "root",
+        "metal_parede_001"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+        "root",
+        "luz_001"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+        "root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "937FF3C2-EDEC-46CB-BD79-8246258C4E70",
+        "root",
+        "piso"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "D03D7B77-7335-4DB4-AA0C-3D19E6B0FE6A" : {
+    "objectMetadataList" : [
+      [
+        "D03D7B77-7335-4DB4-AA0C-3D19E6B0FE6A",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "E4868317-403C-4EDD-8043-58AED0E57264" : {
+    "objectMetadataList" : [
+      [
+        "E4868317-403C-4EDD-8043-58AED0E57264",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  },
+  "E9BD1D94-515B-468B-8A94-BCBAC759FAA8" : {
+    "objectMetadataList" : [
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "piso_cave"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "vidro"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "grade"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "espuma",
+        "NodeGraphs"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "metal_cadeira"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "espuma"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "emission"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "madeira"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "madeira_mesa"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "metal_sala"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "parede"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      },
+      [
+        "E9BD1D94-515B-468B-8A94-BCBAC759FAA8",
+        "Root",
+        "noborders_cave",
+        "_materials",
+        "metal_sala",
+        "NodeGraphs"
+      ],
+      {
+        "isExpanded" : true,
+        "isLocked" : false
+      }
+    ]
+  }
+}

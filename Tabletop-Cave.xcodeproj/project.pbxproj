@@ -14,6 +14,7 @@
 /* Begin PBXFileReference section */
 		3FB142E12E68583A005E5556 /* Tabletop-Cave.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tabletop-Cave.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		3FB142E52E68583A005E5556 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		3FCBE4D62E71B20B00B9D8C3 /* ImmersiveContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = ImmersiveContent; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -70,6 +71,7 @@
 		3FB142E42E68583A005E5556 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
+				3FCBE4D62E71B20B00B9D8C3 /* ImmersiveContent */,
 				3FB142E52E68583A005E5556 /* RealityKitContent */,
 			);
 			path = Packages;
